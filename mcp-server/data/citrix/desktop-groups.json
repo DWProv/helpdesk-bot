@@ -1,0 +1,5 @@
+[
+  { "Uid": 1, "Name": "DG-Buero", "Description": "Standard-Desktop Büro", "DesktopKind": "Shared", "SessionSupport": "MultiSession", "InMaintenanceMode": false, "AutoscalingEnabled": false },
+  { "Uid": 2, "Name": "DG-Callcenter", "Description": "Desktop Callcenter", "DesktopKind": "Shared", "SessionSupport": "MultiSession", "InMaintenanceMode": false, "AutoscalingEnabled": false },
+  { "Uid": 3, "Name": "DG-Entwicklung", "Description": "Desktop Entwicklung", "DesktopKind": "Shared", "SessionSupport": "MultiSession", "InMaintenanceMode": false, "AutoscalingEnabled": true }
+]

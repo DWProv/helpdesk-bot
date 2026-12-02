@@ -1,0 +1,7 @@
+[
+  { "Uid": 4711, "UserName": "CORP\\m.schmid", "MachineName": "CORP\\CTX-BUE-03", "DesktopGroupName": "DG-Buero", "SessionState": "Disconnected", "StartTime": "2026-12-02T07:41:12Z", "SessionStateChangeTime": "2026-12-02T08:58:40Z" },
+  { "Uid": 4712, "UserName": "CORP\\t.keller", "MachineName": "CORP\\CTX-BUE-05", "DesktopGroupName": "DG-Buero", "SessionState": "Disconnected", "StartTime": "2026-12-02T07:12:03Z", "SessionStateChangeTime": "2026-12-02T08:20:15Z" },
+  { "Uid": 4713, "UserName": "CORP\\k.huber", "MachineName": "CORP\\CTX-BUE-01", "DesktopGroupName": "DG-Buero", "SessionState": "Active", "StartTime": "2026-12-02T07:55:00Z", "SessionStateChangeTime": "2026-12-02T07:55:20Z" },
+  { "Uid": 4714, "UserName": "CORP\\l.fischer", "MachineName": "CORP\\CTX-CC-03", "DesktopGroupName": "DG-Callcenter", "SessionState": "Active", "StartTime": "2026-12-02T06:59:10Z", "SessionStateChangeTime": "2026-12-02T06:59:31Z" },
+  { "Uid": 4715, "UserName": "CORP\\p.braun", "MachineName": "CORP\\CTX-ENT-01", "DesktopGroupName": "DG-Entwicklung", "SessionState": "Active", "StartTime": "2026-12-02T07:30:44Z", "SessionStateChangeTime": "2026-12-02T07:31:02Z" }
+]

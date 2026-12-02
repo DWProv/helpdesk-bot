@@ -1,0 +1,10 @@
+[
+  { "UserName": "CORP\\s.yilmaz", "DisplayName": "Selin Yilmaz", "DesktopGroups": ["DG-Callcenter"], "Persona": "Fall 2: Pool voll, nichts fährt hoch" },
+  { "UserName": "CORP\\j.wagner", "DisplayName": "Jonas Wagner", "DesktopGroups": ["DG-Entwicklung"], "Persona": "Fall 2: Pool voll, Autoscale fährt Hosts hoch" },
+  { "UserName": "CORP\\a.berger", "DisplayName": "Anna Berger", "DesktopGroups": ["DG-Buero"], "Persona": "Fall 2 Gegenfall: Kapazität frei, Start klappt trotzdem nicht -> Übergabe" },
+  { "UserName": "CORP\\m.schmid", "DisplayName": "Markus Schmid", "DesktopGroups": ["DG-Buero"], "Persona": "Fall 5: getrennte Session blockiert Neuanmeldung" },
+  { "UserName": "CORP\\t.keller", "DisplayName": "Tanja Keller", "DesktopGroups": ["DG-Buero"], "Persona": "Fall 5 Gegenfall: VDA reagiert nicht -> Abmeldung schlägt fehl -> Übergabe" },
+  { "UserName": "CORP\\k.huber", "DisplayName": "Karin Huber", "DesktopGroups": ["DG-Buero"], "Persona": "Hintergrund" },
+  { "UserName": "CORP\\l.fischer", "DisplayName": "Lukas Fischer", "DesktopGroups": ["DG-Callcenter"], "Persona": "Hintergrund" },
+  { "UserName": "CORP\\p.braun", "DisplayName": "Paula Braun", "DesktopGroups": ["DG-Entwicklung"], "Persona": "Hintergrund" }
+]

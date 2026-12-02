@@ -1,0 +1,14 @@
+[
+  { "MachineName": "CORP\\CTX-BUE-01", "DesktopGroupName": "DG-Buero", "RegistrationState": "Registered", "InMaintenanceMode": false, "PowerState": "On", "SessionCount": 9, "LoadIndex": 4100 },
+  { "MachineName": "CORP\\CTX-BUE-02", "DesktopGroupName": "DG-Buero", "RegistrationState": "Registered", "InMaintenanceMode": false, "PowerState": "On", "SessionCount": 14, "LoadIndex": 6500 },
+  { "MachineName": "CORP\\CTX-BUE-03", "DesktopGroupName": "DG-Buero", "RegistrationState": "Registered", "InMaintenanceMode": false, "PowerState": "On", "SessionCount": 19, "LoadIndex": 8700 },
+  { "MachineName": "CORP\\CTX-BUE-04", "DesktopGroupName": "DG-Buero", "RegistrationState": "Registered", "InMaintenanceMode": false, "PowerState": "On", "SessionCount": 6, "LoadIndex": 2900 },
+  { "MachineName": "CORP\\CTX-BUE-05", "DesktopGroupName": "DG-Buero", "RegistrationState": "Unregistered", "InMaintenanceMode": false, "PowerState": "On", "SessionCount": 1, "LoadIndex": 0 },
+  { "MachineName": "CORP\\CTX-CC-01", "DesktopGroupName": "DG-Callcenter", "RegistrationState": "Registered", "InMaintenanceMode": true, "PowerState": "On", "SessionCount": 0, "LoadIndex": 0 },
+  { "MachineName": "CORP\\CTX-CC-02", "DesktopGroupName": "DG-Callcenter", "RegistrationState": "Registered", "InMaintenanceMode": true, "PowerState": "On", "SessionCount": 0, "LoadIndex": 0 },
+  { "MachineName": "CORP\\CTX-CC-03", "DesktopGroupName": "DG-Callcenter", "RegistrationState": "Registered", "InMaintenanceMode": false, "PowerState": "On", "SessionCount": 22, "LoadIndex": 10000 },
+  { "MachineName": "CORP\\CTX-CC-04", "DesktopGroupName": "DG-Callcenter", "RegistrationState": "Registered", "InMaintenanceMode": false, "PowerState": "On", "SessionCount": 22, "LoadIndex": 10000 },
+  { "MachineName": "CORP\\CTX-ENT-01", "DesktopGroupName": "DG-Entwicklung", "RegistrationState": "Registered", "InMaintenanceMode": false, "PowerState": "On", "SessionCount": 12, "LoadIndex": 10000 },
+  { "MachineName": "CORP\\CTX-ENT-02", "DesktopGroupName": "DG-Entwicklung", "RegistrationState": "Unregistered", "InMaintenanceMode": false, "PowerState": "TurningOn", "SessionCount": 0, "LoadIndex": 0 },
+  { "MachineName": "CORP\\CTX-ENT-03", "DesktopGroupName": "DG-Entwicklung", "RegistrationState": "Unregistered", "InMaintenanceMode": false, "PowerState": "Off", "SessionCount": 0, "LoadIndex": 0 }
+]
