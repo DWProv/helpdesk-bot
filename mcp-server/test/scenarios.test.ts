@@ -6,11 +6,11 @@ import { CitrixMockAdapter } from "../src/adapters/citrix-mock.js";
 import { AuditLog } from "../src/audit.js";
 import { createMcpServer } from "../src/server.js";
 
-/** Frischer Server mit frischen Demo-Daten pro Test. */
+/** Frischer Server mit frischen Demo-Daten pro Test, Demo-Modus (Nutzer als Parameter). */
 async function setup() {
   const adapter = new CitrixMockAdapter();
   const audit = new AuditLog();
-  const server = createMcpServer(adapter, audit);
+  const server = createMcpServer(adapter, audit, { identity: "parameter" });
   const [clientT, serverT] = InMemoryTransport.createLinkedPair();
   await server.connect(serverT);
   const client = new Client({ name: "test", version: "0.0.0" });
