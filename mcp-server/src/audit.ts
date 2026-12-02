@@ -3,7 +3,12 @@ import { appendFileSync } from "node:fs";
 export interface AuditEntry {
   time: string;
   tool: string;
+  /** Nutzer auf der Plattform, z. B. m.schmid */
   user: string;
+  /** Woher die Identität kam: geprüftes Entra-Token oder Demo-Parameter */
+  identity: "token" | "parameter";
+  /** Anmeldename aus dem Token, falls vorhanden */
+  upn?: string;
   target?: string;
   outcome: "ok" | "denied" | "failed";
   detail: string;
